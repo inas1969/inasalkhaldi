@@ -1,0 +1,68 @@
+{
+  "appTitle": "MediaAI Studio",
+  "appSubtitle": "AI-Powered Media Platform",
+  "buttons": {
+    "myAccount": "My Account"
+  },
+  "uploadSection": {
+    "title": "Smart Media Upload",
+    "subtitle": "Upload your media and let AI analyze it for you",
+    "dragDrop": "Drag and drop media here",
+    "supportedFormats": "Supports GIF, MP4, AVI, MOV, WebM",
+    "chooseFiles": "Choose Files",
+    "availableSpace": "Available Space",
+    "securityNote": "Your files are safe and encrypted"
+  },
+  "previewSection": {
+    "title": "Media Preview",
+    "clearAll": "Clear All",
+    "analyzeWithAI": "Analyze with AI",
+    "analyzing": "Analyzing...",
+    "uploadedFiles": "Uploaded Files"
+  },
+  "resultsSection": {
+    "title": "Smart Analysis Results",
+    "subtitle": "Advanced analysis using Artificial Intelligence",
+    "tags": "Tags",
+    "mood": "Mood",
+    "confidence": "Confidence",
+    "description": "Smart Description"
+  },
+  "features": {
+    "whyChooseUs": "Why MediaAI Studio?",
+    "subtitle": "An integrated platform that combines the power of AI with ease of use",
+    "smartAnalysis": {
+      "title": "Smart Analysis",
+      "description": "Analyze media using the latest AI technologies"
+    },
+    "instantResults": {
+      "title": "Instant Results",
+      "description": "Get accurate analysis results in seconds"
+    },
+    "fullSecurity": {
+      "title": "Full Security",
+      "description": "Your data is protected and encrypted with the highest security standards"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 MediaAI Studio. All rights reserved."
+  },
+  "errorType": "File type not supported. Please upload GIF or Video.",
+  "errorSize": "File too large. Max 50MB.",
+  "noFiles": "No files uploaded",
+  "startUpload": "Start uploading now",
+  "statusReady": "Ready",
+  "statusError": "Error",
+  "statusUploading": "Uploading...",
+  "statusProcessing": "Processing...",
+  "statusFinishing": "Finishing...",
+  "statusCompleted": "Completed",
+  "analysisCompleted": "Analysis Completed",
+  "noMedia": "No media to display",
+  "download": "Download",
+  "share": "Share",
+  "shareSuccess": "Link copied to clipboard!",
+  "uploadSuccess": "successfully uploaded!",
+  "waitingResults": "Waiting for analysis...",
+  "waitingDesc": "Select media and click 'Analyze with AI' to start"
+}

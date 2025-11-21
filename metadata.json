@@ -1,0 +1,5 @@
+{
+  "name": "VividMedia Upload & Analyze",
+  "description": "A modern, interactive media uploader for GIFs and Videos featuring drag-and-drop, preview tools, and AI-powered content analysis using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}

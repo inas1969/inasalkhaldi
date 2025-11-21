@@ -1,0 +1,68 @@
+{
+  "appTitle": "MediaAI Studio",
+  "appSubtitle": "منصة الذكاء الاصطناعي للوسائط",
+  "buttons": {
+    "myAccount": "حسابي"
+  },
+  "uploadSection": {
+    "title": "رفع الوسائط الذكية",
+    "subtitle": "حمل وسائطك ودع الذكاء الاصطناعي يحللها لك",
+    "dragDrop": "اسحب وأفلت الوسائط هنا",
+    "supportedFormats": "يدعم GIF, MP4, AVI, MOV, WebM",
+    "chooseFiles": "اختر الملفات",
+    "availableSpace": "السعة المتاحة",
+    "securityNote": "ملفاتك آمنة ومشفرة"
+  },
+  "previewSection": {
+    "title": "معاينة الوسائط",
+    "clearAll": "تنظيف الكل",
+    "analyzeWithAI": "تحليل بالذكاء الاصطناعي",
+    "analyzing": "جاري التحليل...",
+    "uploadedFiles": "الملفات المرفوعة"
+  },
+  "resultsSection": {
+    "title": "نتائج التحليل الذكي",
+    "subtitle": "تحليل متقدم باستخدام الذكاء الاصطناعي",
+    "tags": "التصنيفات",
+    "mood": "الحالة المزاجية",
+    "confidence": "ثقة",
+    "description": "الوصف الذكي"
+  },
+  "features": {
+    "whyChooseUs": "لماذا MediaAI Studio؟",
+    "subtitle": "منصة متكاملة تجمع بين قوة الذكاء الاصطناعي وسهولة الاستخدام",
+    "smartAnalysis": {
+      "title": "تحليل ذكي",
+      "description": "تحليل الوسائط باستخدام أحدث تقنيات الذكاء الاصطناعي"
+    },
+    "instantResults": {
+      "title": "نتائج فورية",
+      "description": "الحصول على نتائج تحليل دقيقة في ثوانٍ معدودة"
+    },
+    "fullSecurity": {
+      "title": "أمان كامل",
+      "description": "بياناتك محمية ومشفرة بأعلى معايير الأمان"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 MediaAI Studio. كل الحقوق محفوظة."
+  },
+  "errorType": "نوع الملف غير مدعوم. يرجى رفع GIF أو فيديو.",
+  "errorSize": "حجم الملف كبير جداً. الحد الأقصى 50 ميجابايت.",
+  "noFiles": "لا توجد ملفات مرفوعة",
+  "startUpload": "ابدأ برفع ملفاتك الآن",
+  "statusReady": "جاهز",
+  "statusError": "خطأ",
+  "statusUploading": "رفع...",
+  "statusProcessing": "جارٍ المعالجة...",
+  "statusFinishing": "إنهاء...",
+  "statusCompleted": "اكتمل",
+  "analysisCompleted": "تم اكتمال التحليل",
+  "noMedia": "لا يوجد وسائط للعرض",
+  "download": "تحميل",
+  "share": "مشاركة",
+  "shareSuccess": "تم نسخ الرابط!",
+  "uploadSuccess": "تم الرفع بنجاح!",
+  "waitingResults": "بانتظار نتائج التحليل...",
+  "waitingDesc": "قم باختيار وسائط واضغط على \"تحليل بالذكاء الاصطناعي\" للبدء"
+}
